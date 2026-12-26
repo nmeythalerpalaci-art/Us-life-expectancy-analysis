@@ -1,8 +1,4 @@
-# Archived results
-
-- `original_statistical_report.txt` is the original report, unchanged.
-- `original_regression_output.txt` contains the original notebook's printed regression statistics.
-- The original scatter/regression figures appear in `../visualizations/original/`.
+This section presents the statistical results obtained from the analysis of U.S. life expectancy between 2000 and 2024, including descriptive statistics, correlation analysis, and simple and multiple linear regression models. The results provide insights into the relationships between economic, social, and healthcare indicators and life expectancy.
 
 ## Interpreting the two sets of simple regressions
 
