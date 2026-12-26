@@ -1,0 +1,108 @@
+Factors Associated with U.S. Life Expectancy (2000–2024)
+
+1. DESCRIPTIVE STATISTICS
+
+indicator.id         Year  Electricity Access  Inflation  Internet Access  GDP per Capita  Drinking Water Access  Suicide Rate  Health Expenditure  Unemployment  Infant Mortality  Life Expectancy    Population
+count           25.000000                25.0  25.000000        25.000000       25.000000              20.000000     22.000000           24.000000     25.000000         25.000000        25.000000  2.500000e+01
+mean          2012.000000               100.0   2.576392        75.307330    63264.726176              99.401736     13.333182           15.698187      5.694720          6.140000        77.969951  3.128468e+08
+std              7.359801                 0.0   1.627764        13.829606     6008.169690               0.408064      1.432409            1.361750      1.836783          0.581664         0.809211  1.771442e+07
+min           2000.000000               100.0  -0.355546        43.079163    55024.354277              98.896972     11.170000           12.490021      3.638000          5.500000        76.329268  2.821624e+08
+25%           2006.000000               100.0   1.622223        68.931198    59612.390722              98.989007     11.930000           14.676456      4.355000          5.600000        77.434146  2.983799e+08
+50%           2012.000000               100.0   2.442583        74.000000    61314.452082              99.388488     13.320000           16.140795      5.280000          6.000000        78.385366  3.143391e+08
+75%           2018.000000               100.0   3.225944        88.498903    67406.831133              99.763579     14.577500           16.532779      6.168000          6.700000        78.641463  3.285296e+08
+max           2024.000000               100.0   8.002800        94.693802    75698.177335              99.980498     15.630000           18.515974      9.633000          7.100000        78.890244  3.400038e+08
+
+2. DEPENDENT AND INDEPENDENT VARIABLES
+
+Dependent Variable (DV):
+
+Life Expectancy: Population health, measured in years.
+
+Independent Variables (IVs) and Justifications:
+
+GDP per Capita: Constant international dollars.
+Higher income may improve access to healthcare, nutrition,
+and better living conditions, increasing life expectancy.
+
+Unemployment: Percentage of the total labor force.
+Higher unemployment may reduce financial stability and
+access to healthcare, decreasing life expectancy.
+
+Inflation: Annual percentage.
+Higher inflation may reduce purchasing power and access
+to essential goods, medicine, and nutritious food.
+
+Population: Total number of inhabitants.
+Population size may influence the availability of healthcare
+services, infrastructure, and public resources.
+
+Internet Access: Percentage of the population.
+Greater internet access may improve access to health
+information, education, and medical services.
+
+Infant Mortality: Deaths per 1,000 live births.
+Higher infant mortality is expected to be associated
+with lower life expectancy.
+
+Electricity Access: Percentage of the population.
+Greater access to electricity may improve living conditions,
+sanitation, and healthcare infrastructure.
+
+Suicide Rate: Deaths per 100,000 people.
+Higher suicide rates may reduce life expectancy
+due to premature deaths.
+
+Drinking Water Access: Percentage of the population.
+Greater access to basic drinking water services may
+reduce diseases and premature deaths.
+
+Health Expenditure: Current health expenditure as a
+percentage of GDP.
+Higher healthcare spending may improve access to medical
+services, disease prevention, and treatment.
+
+
+3. SKEWNESS
+
+Inflation presents a positive skew, meaning that its
+distribution has a longer tail on the right side.
+
+
+4. CORRELATION ANALYSIS
+
+Infant Mortality has the strongest correlation with the
+dependent variable, Life Expectancy, with a negative
+correlation of -0.50.
+
+This indicates a moderate negative relationship between
+infant mortality and life expectancy.
+
+5. UNIVARIATE REGRESSION RESULTS
+
+P-values:
+
+GDP per Capita:        0.141366
+Unemployment:          0.447477
+Inflation:             0.071294
+Population:            0.015536
+Internet Access:       0.048185
+Infant Mortality:      0.011685
+Suicide Rate:          0.046603
+Drinking Water Access: 0.578578
+Health Expenditure:    0.045642
+
+At a significance level of 0.05, Population, Internet Access,
+Infant Mortality, Suicide Rate, and Health Expenditure were
+statistically significant.
+
+
+6. MULTIVARIATE REGRESSION RESULTS
+
+P-value: 0.001027
+
+The multivariate model was statistically significant because
+its p-value was below 0.05. Population, Health Expenditure,
+and GDP per Capita had the largest standardized coefficients
+in magnitude, although none were individually statistically
+significant.
+

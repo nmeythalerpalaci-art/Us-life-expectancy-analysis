@@ -1,0 +1,87 @@
+Original notebook cell 7
+
+Infant Mortality P-value: 0.011685442471975706
+Inflation P-value: 0.07129397468961746
+GDP per Capita P-value: 0.14136613231749906
+
+Original notebook cell 8
+
+
+Coefficients by Magnitude:
+Population               1.678362
+Health Expenditure       1.093736
+GDP per Capita           0.900814
+Drinking Water Access    0.682724
+Infant Mortality         0.652965
+Internet Access          0.327305
+Suicide Rate             0.227601
+Inflation                0.179975
+Unemployment             0.032692
+dtype: float64
+
+Original notebook cell 11
+
+UNIVARIATE RESULTS
+GDP per Capita
+R-squared: 0.09780123165654177
+P-value: 0.22164772420627055
+
+Unemployment
+R-squared: 0.0071838831130163535
+P-value: 0.746370254815343
+
+Inflation
+R-squared: 0.28039969949882754
+P-value: 0.028814159503654048
+
+Population
+R-squared: 0.0001327568293061024
+P-value: 0.9649928860826259
+
+Internet Access
+R-squared: 0.0771289793853211
+P-value: 0.2804698235061138
+
+Infant Mortality
+R-squared: 0.0058805332446969115
+P-value: 0.7698843215929226
+
+Suicide Rate
+R-squared: 2.2704053900555943e-05
+P-value: 0.9855195144668077
+
+Drinking Water Access
+R-squared: 0.03629392944531128
+P-value: 0.46391841918920607
+
+Health Expenditure
+R-squared: 0.03652447044391696
+P-value: 0.4624757447384623
+
+MULTIVARIATE RESULTS
+R-squared: 0.9481108392425313
+P-value: 0.0010267569071490987
+
+Individual P-values:
+GDP per Capita           0.170396
+Unemployment             0.892923
+Inflation                0.183163
+Population               0.442689
+Internet Access          0.210593
+Infant Mortality         0.628812
+Suicide Rate             0.703304
+Drinking Water Access    0.349239
+Health Expenditure       0.057375
+dtype: float64
+
+Standardized Coefficients:
+GDP per Capita          -0.900814
+Unemployment             0.032692
+Inflation               -0.179975
+Population               1.678362
+Internet Access          0.327305
+Infant Mortality        -0.652965
+Suicide Rate            -0.227601
+Drinking Water Access   -0.682724
+Health Expenditure      -1.093736
+dtype: float64
